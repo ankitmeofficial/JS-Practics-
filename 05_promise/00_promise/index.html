@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hn ji inspect kr ke console me dekho na </h1>
+  
+<script>
+
+
+
+
+// this code will in under pending 
+let promise= new promise(()=>{
+    console.log('data is featching ');
+})
+
+
+// this code got resolve with there resolve value 
+let promise = new Promise((resolve, reject)=>{
+    console.log("data is fetching "); 
+    resolve("problem resolve with resolve value ......");
+    
+    
+    // this code got rejected  
+let promise= new promise((resolve , reject)=>{
+    console.log("data is featching ");
+reject("hear will be error massage ")
+});
+
+
+
+
+}) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+</body>
+</html>
